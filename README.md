@@ -78,3 +78,4 @@ Merges automatically evaluate eligible runtime changes for a stable release afte
 all tests, both Docker image publications, and registry verification pass. Docs-only
 and test-only changes do not create releases. Monday and manual runs remain fallbacks.
 See [release policy, bootstrap, and recovery](docs/getting-started/updating.md#application-versioning-policy).
+rehearsal
