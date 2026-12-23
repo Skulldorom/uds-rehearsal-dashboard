@@ -79,3 +79,4 @@ all tests, both Docker image publications, and registry verification pass. Docs-
 and test-only changes do not create releases. Monday and manual runs remain fallbacks.
 See [release policy, bootstrap, and recovery](docs/getting-started/updating.md#application-versioning-policy).
 rehearsal
+again
