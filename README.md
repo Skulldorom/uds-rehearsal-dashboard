@@ -80,3 +80,4 @@ and test-only changes do not create releases. Monday and manual runs remain fall
 See [release policy, bootstrap, and recovery](docs/getting-started/updating.md#application-versioning-policy).
 rehearsal
 again
+thrice
