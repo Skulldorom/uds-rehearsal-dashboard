@@ -1,4 +1,4 @@
-// Canonical quota pacing (contract version 1).
+// Canonical quota pacing (contract version 1). Rehearsal.
 //
 // Compares how much of a quota window is used with how much of the window's
 // time has passed. The browser extension runs this file as-is for parity, so it
