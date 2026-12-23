@@ -363,6 +363,7 @@ class DashboardConfigUsage(BaseModel):
     alerts: list[AlertStateRead] = Field(default_factory=list)
     historical_alerts: list[AlertStateRead] = Field(default_factory=list)
     alert_state: str = "normal"
+    rehearsal: str | None = None
 
 
 class HomepageProviderRow(BaseModel):
