@@ -49,3 +49,4 @@ export function contrastRatio(first, second) {
   const [high, low] = [luminance(first), luminance(second)].sort((a, b) => b - a)
   return (high + 0.05) / (low + 0.05)
 }
+/* rehearsal */
